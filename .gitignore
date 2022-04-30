@@ -2,7 +2,6 @@ dist
 test-result.log
 .nyc_output
 coverage
-.env
 
 
 # Lambda deployment files
@@ -12,3 +11,4 @@ lambdas/*/*.zip
 node_modules
 lambdas/*/node_modules/
 server/public/*.xml
+config.bat
